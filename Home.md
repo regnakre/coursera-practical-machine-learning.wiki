@@ -1,7 +1,6 @@
 #Coursera Practical Machine Learning -  Final Project
 
-## Preparing the Data:
-
+`## Preparing the Data:
 library(lattice); library(ggplot2); library(caret); library(randomForest); library(rpart); library(rpart.plot);
 library(RColorBrewer)
 library(rattle)
@@ -25,7 +24,7 @@ training_test <- training[-intrain,]
 ### let's check the number of items in each classe with a bar graph
 png('plot1.png')
 plot(training_train$classe, col="gray", main="# of Classes at Each Level", xlab="classe", ylab="frequency")
-dev.off()
+dev.off()`
 
 ![Plot 1](/relative/path/to/plot1.png?raw=true "")
 
